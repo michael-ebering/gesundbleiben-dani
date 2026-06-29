@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5f0e8"/>
+      <stop offset="100%" stop-color="#faf8f2"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.85" cy="0.15" r="0.12">
+      <stop offset="0%" stop-color="#f5e6c8" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#f5e6c8" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#f5e6c8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur1"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="blur2"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="blur3"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+
+  <!-- Sky base -->
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+
+  <!-- Sun glow top-right -->
+  <circle cx="1630" cy="160" r="200" fill="url(#sun)"/>
+  <circle cx="1630" cy="160" r="60" fill="#f5e6c8" opacity="0.15" filter="url(#blur2)"/>
+
+  <!-- Distant treeline (blurred, very soft) -->
+  <g opacity="0.12" filter="url(#blur3)">
+    <path d="M0,700 Q100,620 200,660 Q350,580 500,630 Q650,560 800,610 Q950,550 1100,600 Q1250,540 1400,590 Q1550,530 1700,580 Q1850,550 1920,570 L1920,900 L0,900 Z" fill="#8a9a6a"/>
+  </g>
+
+  <!-- Mid treeline -->
+  <g opacity="0.18" filter="url(#blur2)">
+    <path d="M0,750 Q150,680 300,720 Q450,650 600,700 Q750,630 900,680 Q1050,620 1200,670 Q1350,610 1500,660 Q1650,620 1800,650 Q1900,640 1920,645 L1920,1000 L0,1000 Z" fill="#6b7a4e"/>
+  </g>
+
+  <!-- Tree silhouettes — left cluster -->
+  <g opacity="0.14" filter="url(#blur1)">
+    <!-- trunk -->
+    <rect x="95" y="520" width="12" height="200" rx="3" fill="#5a6640"/>
+    <!-- canopy -->
+    <ellipse cx="101" cy="480" rx="55" ry="70" fill="#6b7a4e"/>
+    <ellipse cx="85" cy="500" rx="40" ry="50" fill="#7a8a5a"/>
+    <ellipse cx="120" cy="495" rx="38" ry="48" fill="#5e6e44"/>
+  </g>
+
+  <g opacity="0.12" filter="url(#blur1)">
+    <rect x="180" y="540" width="10" height="180" rx="3" fill="#5a6640"/>
+    <ellipse cx="185" cy="505" rx="48" ry="60" fill="#6b7a4e"/>
+    <ellipse cx="170" cy="520" rx="35" ry="45" fill="#7a8a5a"/>
+    <ellipse cx="200" cy="515" rx="33" ry="42" fill="#5e6e44"/>
+  </g>
+
+  <!-- Tree silhouettes — right cluster -->
+  <g opacity="0.15" filter="url(#blur1)">
+    <rect x="1680" y="500" width="14" height="220" rx="3" fill="#5a6640"/>
+    <ellipse cx="1687" cy="455" rx="60" ry="75" fill="#6b7a4e"/>
+    <ellipse cx="1670" cy="475" rx="42" ry="55" fill="#7a8a5a"/>
+    <ellipse cx="1705" cy="470" rx="40" ry="52" fill="#5e6e44"/>
+  </g>
+
+  <g opacity="0.11" filter="url(#blur1)">
+    <rect x="1770" y="530" width="11" height="190" rx="3" fill="#5a6640"/>
+    <ellipse cx="1775" cy="495" rx="50" ry="62" fill="#6b7a4e"/>
+    <ellipse cx="1760" cy="510" rx="36" ry="46" fill="#7a8a5a"/>
+    <ellipse cx="1792" cy="505" rx="34" ry="44" fill="#5e6e44"/>
+  </g>
+
+  <!-- Foreground treeline (bottom, more visible) -->
+  <g opacity="0.22" filter="url(#blur1)">
+    <path d="M0,820 Q80,760 160,800 Q240,740 340,790 Q440,730 540,780 Q640,720 750,770 Q860,710 970,760 Q1080,720 1190,750 Q1300,710 1410,760 Q1520,720 1630,750 Q1740,730 1850,740 L1920,735 L1920,1080 L0,1080 Z" fill="#4a5a34"/>
+  </g>
+
+  <!-- Scattered leaves / light spots -->
+  <g opacity="0.08" filter="url(#blur2)">
+    <circle cx="300" cy="350" r="25" fill="#a8b87a"/>
+    <circle cx="500" cy="280" r="18" fill="#b8c88a"/>
+    <circle cx="750" cy="320" r="22" fill="#a8b87a"/>
+    <circle cx="1000" cy="260" r="20" fill="#b8c88a"/>
+    <circle cx="1300" cy="340" r="28" fill="#a8b87a"/>
+    <circle cx="1550" cy="290" r="16" fill="#b8c88a"/>
+  </g>
+
+  <!-- Bottom grass hint -->
+  <g opacity="0.10" filter="url(#blur2)">
+    <path d="M0,950 Q200,920 400,940 Q600,910 800,935 Q1000,905 1200,930 Q1400,915 1600,925 Q1800,920 1920,930 L1920,1080 L0,1080 Z" fill="#7a8a5a"/>
+  </g>
+</svg>
