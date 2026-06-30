@@ -1,0 +1,35 @@
+# Daniela Slomski-Gindl — gesundbleiben.shop
+# Ganzheitliche Gesundheitsberatung für Körper, Geist und Seele
+
+## Über mich
+Daniela Slomski-Gindl ist eine ganzheitliche Gesundheitsberatung in Neufahrn bei Freising. Nach einer eigenen Gesundheitskrise 2018 hat sie sich intensiv mit Naturheilkunde, Kräutungskunde und mentaler Stärke beschäftigt. Sie begleitet Menschen auf dem Weg zu mehr Wohlbefinden.
+
+## Kernkompetenzen
+- Körper & Gesundheit: Basisversorgung, Ernährung, Entgiftung, Kräuterwissen, Wechseljahre
+- Geist, Seele & Mindset: Mentale Transformation, Blockaden lösen, Manifestation, Stressreduktion
+
+## Persönliche Geschichte
+2018: Schwere gesundheitliche Probleme (Migräne, Restless-Legs, Herzrasen) führten zu einer vollständigen Neuorientierung. Aroniabeerensaft als Auslöser für die Heilung. Reise durch Naturheilkunde und Persönlichkeitsentwicklung.
+
+## Leistungen
+- Persönliche Beratung (Online und vor Ort)
+- Workshops zu Ernährung und Naturheilkunde
+- Begleitung bei gesundheitlichen Transformationen
+- Kräuter- und Nährstoffberatung
+
+## Kontakt
+E-Mail: daniela@gesundbleiben.shop
+Telefon: +49 172 823 35 04
+Adresse: Dietersheimer Straße 12a, 85375 Neufahrn
+
+## Website-Struktur
+/: Startseite mit persönlicher Geschichte
+/koerper: Körper & Gesundheit
+/geist: Geist, Seele & Mindset
+/ueber-mich: Über mich — ausführliche Biografie
+/kontakt: Kontaktseite mit E-Mail und WhatsApp
+/impressum: Impressum gemäß § 5 DDG
+/datenschutz: Datenschutzerklärung gemäß DSGVO
+
+## Rechtlicher Hinweis
+Diese Website ersetzt keine ärztliche Beratung, Diagnose oder Behandlung.
